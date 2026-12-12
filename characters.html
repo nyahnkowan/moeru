@@ -26,6 +26,13 @@
         <label>Volume <input id="music-vol" type="range" min="0" max="1" step="0.05" value="0.4"></label>
       </div>
       <audio id="bgm" src="audio/music.mp3" loop preload="none"></audio>
+      <div class="stamps">
+        <img src="https://adriansblinkiecollection.neocities.org/stamps/j3.png" alt="Decorative stamp 1" loading="lazy" referrerpolicy="no-referrer">
+        <img src="https://adriansblinkiecollection.neocities.org/stamps/c3.gif" alt="Decorative stamp 2" loading="lazy" referrerpolicy="no-referrer">
+        <img src="https://adriansblinkiecollection.neocities.org/stamps/e36.png" alt="Decorative stamp 3" loading="lazy" referrerpolicy="no-referrer">
+        <img src="https://adriansblinkiecollection.neocities.org/stamps/a8.gif" alt="Decorative stamp 4" loading="lazy" referrerpolicy="no-referrer">
+        <img src="https://adriansblinkiecollection.neocities.org/buttons/a6.gif" alt="Decorative stamp 5" loading="lazy" referrerpolicy="no-referrer">
+      </div>
     </aside>
     <main>
       <section class="patch">
@@ -33,28 +40,70 @@
         <p>The cast, in one place.</p>
       </section>
 
-      <section class="patch">
-        <h2>OCs</h2>
-        <div class="gallery">
-          <figure><img src="images/cayden.webp" alt="Cayden, a fluffy tan dog character with teal eyes" loading="lazy" width="1000" height="1000"><figcaption>Cayden<small>A fluffy dog.</small></figcaption></figure>
-          <figure><img src="images/mellisa.webp" alt="Mellisa holding a big fork, with pale pink hair and red cat ears" loading="lazy" width="666" height="1000"><figcaption>Mellisa<small>A comfy  and lazy girl.</small></figcaption></figure>
-          <figure><img src="images/deer-and-bunny.webp" alt="A brown deer and a white bunny in sunglasses" loading="lazy" width="1000" height="1000"><figcaption>Fawn and banyn<small>mischievous stare.</small></figcaption></figure>
-          <figure><img src="images/deer-and-bunny-sketch.webp" alt="Line sketch of the bunny in sunglasses on the deer" loading="lazy" width="1000" height="1000"><figcaption>reaalistic fawn and banyn<small>comfort.</small></figcaption></figure>
-          <figure><img src="images/patchwork-doll.webp" alt="Half-pink, half-grey patchwork doll with a button eye" loading="lazy" width="512" height="1000"><figcaption>Food poison<small>A mix of tween and older brother core.</small></figcaption></figure>
-          <figure><img src="images/patchwork-chibi.webp" alt="Chibi version of the patchwork doll with bunny ears" loading="lazy" width="872" height="1000"><figcaption>Food poison<small>Sweet then sour.</small></figcaption></figure>
-          <figure><img src="images/plaid-bunny.webp" alt="Long-haired bunny in a red plaid sweater on a checkered background" loading="lazy" width="1000" height="1000"><figcaption>Krout<small>krout.</small></figcaption></figure>
-          <figure><img src="images/clover-kid.webp" alt="Brown kid with dreadlocks in a clover field" loading="lazy" width="1000" height="946"><figcaption>Zayden<small>chibi.</small></figcaption></figure>
-          <figure><img src="images/heart-kid.webp" alt="Orange hamster-eared kid on a pink heart background" loading="lazy" width="1000" height="998"><figcaption>Amelia<small>Chibi.</small></figcaption></figure>
-          <figure><img src="images/pool-kid.webp" alt="Pale kid with pink and teal horns and a donut floatie" loading="lazy" width="999" height="1000"><figcaption>Rem<small>forgetting something?</small></figcaption></figure>
-          <figure><img src="images/pool-kid-ref.webp" alt="Full reference sheet of the pale kid with pink and teal horns, a donut floatie and a shark tail" loading="lazy" width="840" height="1400"><figcaption>Rem<small>Reference sheet.</small></figcaption></figure>
-          <figure><img src="images/miss-pepperz.webp" alt="Miss Pepperz, a pale blue chibi with dark red hair and a Dr Pepper tank top" loading="lazy" width="1000" height="1000"><figcaption>Miss Pepperz<small>Chibi ref.</small></figcaption></figure>
-          <figure><img src="images/cat-phone.webp" alt="Blonde cat-eared kid hugging a big phone" loading="lazy" width="1000" height="1000"><figcaption>Yanax<small>Internet trickster.</small></figcaption></figure>
-          <figure><img src="images/pink-bow.webp" alt="Pink-haired character with a blue bow and scarf holding a bag of snacks" loading="lazy" width="625" height="646"><figcaption>Lana<small>A caring teletubby.</small></figcaption></figure>
+      <section class="patch tabs">
+        <div class="tablist" role="tablist" aria-label="Character sections">
+          <button type="button" role="tab" id="tab-ocs" aria-controls="panel-ocs" aria-selected="true">OCs</button><button type="button" role="tab" id="tab-commissioned" aria-controls="panel-commissioned" aria-selected="false">Commissioned</button><button type="button" role="tab" id="tab-adopts" aria-controls="panel-adopts" aria-selected="false">Adopts</button><button type="button" role="tab" id="tab-gifted" aria-controls="panel-gifted" aria-selected="false">Gifted</button><button type="button" role="tab" id="tab-drawings" aria-controls="panel-drawings" aria-selected="false">My drawings</button>
         </div>
+        <section class="tab-panel" id="panel-ocs" role="tabpanel" aria-labelledby="tab-ocs">
+          <h2>OCs</h2>
+          <div class="gallery">
+              <figure><img src="images/cayden.webp" alt="Cayden, a fluffy tan dog character with teal eyes" loading="lazy" width="1000" height="1000"><figcaption>Cayden<small>A fluffy dog.</small></figcaption></figure>
+              <figure><img src="images/mellisa.webp" alt="Mellisa holding a big fork, with pale pink hair and red cat ears" loading="lazy" width="666" height="1000"><figcaption>Mellisa<small>A comfy  and lazy girl.</small></figcaption></figure>
+              <figure><img src="images/deer-and-bunny.webp" alt="A brown deer and a white bunny in sunglasses" loading="lazy" width="1000" height="1000"><figcaption>Fawn and banyn<small>mischievous stare.</small></figcaption></figure>
+              <figure><img src="images/deer-and-bunny-sketch.webp" alt="Line sketch of the bunny in sunglasses on the deer" loading="lazy" width="1000" height="1000"><figcaption>reaalistic fawn and banyn<small>comfort.</small></figcaption></figure>
+              <figure><img src="images/patchwork-doll.webp" alt="Half-pink, half-grey patchwork doll with a button eye" loading="lazy" width="512" height="1000"><figcaption>Food poison<small>A mix of tween and older brother core.</small></figcaption></figure>
+              <figure><img src="images/patchwork-chibi.webp" alt="Chibi version of the patchwork doll with bunny ears" loading="lazy" width="872" height="1000"><figcaption>Food poison<small>Sweet then sour.</small></figcaption></figure>
+              <figure><img src="images/plaid-bunny.webp" alt="Long-haired bunny in a red plaid sweater on a checkered background" loading="lazy" width="1000" height="1000"><figcaption>Krout<small>krout.</small></figcaption></figure>
+              <figure><img src="images/clover-kid.webp" alt="Brown kid with dreadlocks in a clover field" loading="lazy" width="1000" height="946"><figcaption>Zayden<small>chibi.</small></figcaption></figure>
+              <figure><img src="images/heart-kid.webp" alt="Orange hamster-eared kid on a pink heart background" loading="lazy" width="1000" height="998"><figcaption>Amelia<small>Chibi.</small></figcaption></figure>
+              <figure><img src="images/pool-kid.webp" alt="Pale kid with pink and teal horns and a donut floatie" loading="lazy" width="999" height="1000"><figcaption>Rem<small>forgetting something?</small></figcaption></figure>
+              <figure><img src="images/pool-kid-ref.webp" alt="Full reference sheet of the pale kid with pink and teal horns, a donut floatie and a shark tail" loading="lazy" width="840" height="1400"><figcaption>Rem<small>Reference sheet.</small></figcaption></figure>
+              <figure><img src="images/miss-pepperz.webp" alt="Miss Pepperz, a pale blue chibi with dark red hair and a Dr Pepper tank top" loading="lazy" width="1000" height="1000"><figcaption>Miss Pepperz<small>Unrendered.</small></figcaption></figure>
+            <figure><img src="images/miss-pepperz-rendered.webp" alt="Miss Pepperz fully rendered: a pale blue chibi with brown hair, red eyes, a Dr Pepper cap and tank top, and a soda can on each side" loading="lazy" width="1000" height="1080"><figcaption>Miss Pepperz<small>Fully rendered.</small></figcaption></figure>
+              <figure><img src="images/cat-phone.webp" alt="Blonde cat-eared kid hugging a big phone" loading="lazy" width="1000" height="1000"><figcaption>Yanax<small>Internet trickster.</small></figcaption></figure>
+              <figure><img src="images/pink-bow.webp" alt="Pink-haired character with a blue bow and scarf holding a bag of snacks" loading="lazy" width="625" height="646"><figcaption>Lana<small>A caring teletubby.</small></figcaption></figure>
+          </div>
+        </section>
+        <section class="tab-panel" id="panel-commissioned" role="tabpanel" aria-labelledby="tab-commissioned" hidden>
+          <h2>Commissioned</h2>
+          <div class="gallery">
+              <figure><img src="images/deer-and-bunny.webp" alt="A brown deer and a white bunny in sunglasses" loading="lazy" width="1000" height="1000"><figcaption>Fawn and banyn<small>mischievous stare.</small></figcaption></figure>
+              <figure><img src="images/deer-and-bunny-sketch.webp" alt="Line sketch of the bunny in sunglasses on the deer" loading="lazy" width="1000" height="1000"><figcaption>reaalistic fawn and banyn<small>comfort.</small></figcaption></figure>
+              <figure><img src="images/patchwork-doll.webp" alt="Half-pink, half-grey patchwork doll with a button eye" loading="lazy" width="512" height="1000"><figcaption>Food poison<small>A mix of tween and older brother core.</small></figcaption></figure>
+              <figure><img src="images/patchwork-chibi.webp" alt="Chibi version of the patchwork doll with bunny ears" loading="lazy" width="872" height="1000"><figcaption>Food poison<small>Sweet then sour.</small></figcaption></figure>
+              <figure><img src="images/plaid-bunny.webp" alt="Long-haired bunny in a red plaid sweater on a checkered background" loading="lazy" width="1000" height="1000"><figcaption>Krout<small>krout.</small></figcaption></figure>
+          </div>
+        </section>
+        <section class="tab-panel" id="panel-adopts" role="tabpanel" aria-labelledby="tab-adopts" hidden>
+          <h2>Adopts</h2>
+          <div class="gallery">
+              <figure><img src="images/cayden.webp" alt="Cayden, a fluffy tan dog character with teal eyes" loading="lazy" width="1000" height="1000"><figcaption>Cayden<small>A fluffy dog.</small></figcaption></figure>
+              <figure><img src="images/mellisa.webp" alt="Mellisa holding a big fork, with pale pink hair and red cat ears" loading="lazy" width="666" height="1000"><figcaption>Mellisa<small>A comfy  and lazy girl.</small></figcaption></figure>
+              <figure><img src="images/clover-kid.webp" alt="Brown kid with dreadlocks in a clover field" loading="lazy" width="1000" height="946"><figcaption>Zayden<small>chibi.</small></figcaption></figure>
+              <figure><img src="images/heart-kid.webp" alt="Orange hamster-eared kid on a pink heart background" loading="lazy" width="1000" height="998"><figcaption>Amelia<small>Chibi.</small></figcaption></figure>
+              <figure><img src="images/pool-kid.webp" alt="Pale kid with pink and teal horns and a donut floatie" loading="lazy" width="999" height="1000"><figcaption>Rem<small>forgetting something?</small></figcaption></figure>
+              <figure><img src="images/pool-kid-ref.webp" alt="Full reference sheet of the pale kid with pink and teal horns, a donut floatie and a shark tail" loading="lazy" width="840" height="1400"><figcaption>Rem<small>Reference sheet.</small></figcaption></figure>
+            <figure><img src="images/miss-pepperz-rendered.webp" alt="Miss Pepperz fully rendered: a pale blue chibi with brown hair, red eyes, a Dr Pepper cap and tank top, and a soda can on each side" loading="lazy" width="1000" height="1080"><figcaption>Miss Pepperz<small>Fully rendered.</small></figcaption></figure>
+          </div>
+        </section>
+        <section class="tab-panel" id="panel-gifted" role="tabpanel" aria-labelledby="tab-gifted" hidden>
+          <h2>Gifted</h2>
+          <div class="gallery">
+              <figure><img src="images/cat-phone.webp" alt="Blonde cat-eared kid hugging a big phone" loading="lazy" width="1000" height="1000"><figcaption>Yanax<small>Internet trickster.</small></figcaption></figure>
+          </div>
+        </section>
+        <section class="tab-panel" id="panel-drawings" role="tabpanel" aria-labelledby="tab-drawings" hidden>
+          <h2>My drawings</h2>
+          <div class="gallery">
+              <figure><img src="images/pink-bow.webp" alt="Pink-haired character with a blue bow and scarf holding a bag of snacks" loading="lazy" width="625" height="646"><figcaption>Lana<small>A caring teletubby.</small></figcaption></figure>
+              <figure><img src="images/miss-pepperz.webp" alt="Miss Pepperz, a pale blue chibi with dark red hair and a Dr Pepper tank top" loading="lazy" width="1000" height="1000"><figcaption>Miss Pepperz<small>Unrendered.</small></figcaption></figure>
+          </div>
+        </section>
       </section>
       <footer>Made with care.</footer>
     </main>
   </div>
   <script src="music.js" defer></script>
+  <script src="tabs.js" defer></script>
 </body>
 </html>

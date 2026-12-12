@@ -136,3 +136,22 @@ footer { text-align: center; font-size: .9rem; color: var(--mist); padding-top: 
 
 /* chat */
 .chatbox iframe { display: block; width: 100%; height: 450px; border: 0; border-radius: 12px; }
+
+/* tabs */
+.tablist { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.tablist button { font: inherit; cursor: pointer; padding: 8px 18px; border: 2px dashed var(--mist); border-radius: 999px; background: var(--dusk); color: var(--sage); }
+.tablist button:hover { border-color: var(--lime); }
+.tablist button[aria-selected="true"] { background: var(--lime); color: var(--slate); border-style: solid; border-color: var(--lime); }
+.tablist button:focus-visible { outline: 3px solid var(--lime); outline-offset: 3px; }
+.tab-panel[hidden] { display: none; }
+.tab-panel + .tab-panel { margin-top: 28px; }
+.tabs.ready .tab-panel > h2 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.tabs:not(.ready) .tablist { display: none; }
+
+/* stamps / blinkies */
+.stamps { margin-top: 18px; padding-top: 16px; border-top: 2px dashed var(--moss); display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; }
+.stamps img { display: block; max-width: 100%; height: auto; image-rendering: pixelated; }
+
+/* stamps and blinkies */
+.stamps { margin-top: 18px; padding-top: 16px; border-top: 2px dashed var(--moss); display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; align-items: center; }
+.stamps img { display: block; max-width: 100%; height: auto; image-rendering: pixelated; }
