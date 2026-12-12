@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Welcome to the blog | Peace and Life</title>
+  <meta name="description" content="How this blog works.">
+  <link rel="icon" href="images/icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <aside class="side patch">
+      <img class="avatar" src="images/icon.png" alt="My icon">
+      <h1>Kalcifer</h1>
+      <p>hello! this is my a personal site for projs or other works.</p>
+      <nav aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="characters.html">Characters</a>
+        <a href="blog.html" aria-current="page">Blog</a>
+        <a href="links.html">Links</a>
+      </nav>
+      <div class="music">
+        <button id="music-btn" type="button" aria-pressed="false">Play music</button>
+        <label>Volume <input id="music-vol" type="range" min="0" max="1" step="0.05" value="0.4"></label>
+      </div>
+      <audio id="bgm" src="audio/music.mp3" loop preload="none"></audio>
+    </aside>
+    <main>
+      <article class="patch post">
+        <h1>Welcome to the blog</h1>
+        <p class="date">December 11, 2026</p>
+        <p>I've been trying to work on a new style since yesterday!</p>
+       
+        <!-- To show an image from Catbox, paste its direct link (it starts with https://files.catbox.moe/):
+        <img src="https://files.catbox.moe/abc123.png" alt="Describe the picture"> -->
+        <p><a href="blog.html">Back to the blog</a></p>
+      </article>
+      <footer>Made with care.</footer>
+    </main>
+  </div>
+  <script src="music.js" defer></script>
+</body>
+</html>

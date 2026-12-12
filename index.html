@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Peace and Life</title>
+  <meta name="description" content="A cozy personal site and home base for everything I make.">
+  <link rel="icon" href="images/icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <aside class="side patch">
+      <img class="avatar" src="images/icon.png" alt="My icon">
+      <h1>Kalcifer</h1>
+      <p>hello! this is my a personal site for projs or other works.</p>
+      <nav aria-label="Main">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="characters.html">Characters</a>
+        <a href="blog.html">Blog</a>
+        <a href="links.html">Links</a>
+        <a href="chat.html">Chat</a>
+      </nav>
+      <div class="music">
+        <button id="music-btn" type="button" aria-pressed="false">Play music</button>
+        <label>Volume <input id="music-vol" type="range" min="0" max="1" step="0.05" value="0.4"></label>
+      </div>
+      <audio id="bgm" src="audio/music.mp3" loop preload="none"></audio>
+    </aside>
+    <main>
+      <section class="patch">
+        <h1>Welcome</h1>
+        <p>hello! this is a blog/bio ish site!</p>
+      </section>
+
+      <section class="patch">
+        <h2>Sub folders</h2>
+        <div class="paths">
+          <a class="path" href="characters.html"><strong>OCs</strong><span>View designs.</span></a>
+          <a class="path" href="links.html"><strong>Links</strong><span>Other sites and friends.</span></a>
+          <a class="path" href="blog.html"><strong>Blog</strong><span>Updates, thoughts and drawings.</span></a>
+          <a class="path" href="https://catbox.moe/c/ek2gzr"><strong>Gallery</strong><span>Art and photos (Hosted with catbox).</span></a>
+          <a class="path" href="chat.html"><strong>Chat</strong><span>Leave a message.</span></a>
+        </div>
+      </section>
+
+      <section class="patch quiet">
+        <h2>Lately</h2>
+        <ul class="plain">
+          <li>Working on: this very website</li>
+          <li>Listening to: Searching ◛⑅·˚ ༘ ♡ 私はより良くなるように努めます</li>
+          <li>Drinking: Water or soda</li>
+        </ul>
+      </section>
+      <footer>Made with care. Last updated December 2026.</footer>
+    </main>
+  </div>
+  <script src="music.js" defer></script>
+</body>
+</html>

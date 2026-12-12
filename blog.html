@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blog | Peace and Life</title>
+  <meta name="description" content="Updates, thoughts and drawings.">
+  <link rel="icon" href="images/icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <aside class="side patch">
+      <img class="avatar" src="images/icon.png" alt="My icon">
+      <h1>Kalcifer</h1>
+      <p>hello! this is my a personal site for projs or other works.</p>
+      <nav aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="characters.html">Characters</a>
+        <a href="blog.html" aria-current="page">Blog</a>
+        <a href="links.html">Links</a>
+        <a href="chat.html">Chat</a>
+      </nav>
+      <div class="music">
+        <button id="music-btn" type="button" aria-pressed="false">Play music</button>
+        <label>Volume <input id="music-vol" type="range" min="0" max="1" step="0.05" value="0.4"></label>
+      </div>
+      <audio id="bgm" src="audio/music.mp3" loop preload="none"></audio>
+    </aside>
+    <main>
+      <section class="patch">
+        <h1>Blog</h1>
+        <p>Updates, thoughts and drawings.</p>
+      </section>
+
+      <section class="patch">
+        <h2>Posts</h2>
+        <!-- Newest post goes on top. Copy one line per post. -->
+        <div class="posts">
+          <a class="path" href="post-Art-Style.html"><strong>Learing a new style!</strong><span>December 11, 2026.</span></a>
+        </div>
+      </section>
+      <footer>Made with care.</footer>
+    </main>
+  </div>
+  <script src="music.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Links |</title>
+  <meta name="description" content="My other sites and favorite places.">
+  <link rel="icon" href="images/icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <aside class="side patch">
+      <img class="avatar" src="images/icon.png" alt="My icon">
+      <h1>Kalcifer</h1>
+      <p>hello! this is my a personal site for projs or other works.</p>
+      <nav aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="characters.html">Characters</a>
+        <a href="blog.html">Blog</a>
+        <a href="links.html" aria-current="page">Links</a>
+        <a href="chat.html">Chat</a>
+      </nav>
+      <div class="music">
+        <button id="music-btn" type="button" aria-pressed="false">Play music</button>
+        <label>Volume <input id="music-vol" type="range" min="0" max="1" step="0.05" value="0.4"></label>
+      </div>
+      <audio id="bgm" src="audio/music.mp3" loop preload="none"></audio>
+    </aside>
+    <main>
+      <section class="patch">
+        <h1>Links</h1>
+      </section>
+
+      <section class="patch">
+        <h2>Find me elsewhere</h2>
+        <div class="paths">
+          <a class="path" href="https://noiz.bio/moeru"><strong>Bio Page</strong><span>All my links in one place.</span></a>
+          <a class="path" href="https://tiktok.com/@kahniie"><strong>Art account</strong><span>drop a follow!.</span></a>
+          <a class="path" href="https://ko-fi.com/moeruh"><strong>ko-fi</strong><span>To support/comm me!</span></a>
+        </div>
+      </section>
+
+      <section class="patch quiet">
+        <h2>Friends</h2>
+        <ul class="plain">
+          <li><a href="https://guns.lol/420fish">A friend's page</a></li>
+          <li><a href="https://guns.lol/lank">A friend's page</a></li>
+          <li><a href="https://tiktok.com/@yinbxz">A friend's page</a></li>
+          <li><a href="https://tiktok.com/@wuqkazoo">A friend's page</a></li>
+        </ul>
+      </section>
+      <footer>Made with care.</footer>
+    </main>
+  </div>
+  <script src="music.js" defer></script>
+</body>
+</html>
