@@ -47,6 +47,7 @@ p { margin: 0 0 1rem; max-width: 62ch; }
   margin: 0 auto;
   padding: 28px 20px 40px;
   align-items: start;
+  position: relative;
 }
 main { display: grid; gap: 24px; }
 
@@ -148,10 +149,15 @@ footer { text-align: center; font-size: .9rem; color: var(--mist); padding-top: 
 .tabs.ready .tab-panel > h2 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 .tabs:not(.ready) .tablist { display: none; }
 
-/* stamps / blinkies */
-.stamps { margin-top: 18px; padding-top: 16px; border-top: 2px dashed var(--moss); display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; }
-.stamps img { display: block; max-width: 100%; height: auto; image-rendering: pixelated; }
-
 /* stamps and blinkies */
 .stamps { margin-top: 18px; padding-top: 16px; border-top: 2px dashed var(--moss); display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; align-items: center; }
 .stamps img { display: block; max-width: 100%; height: auto; image-rendering: pixelated; }
+
+/* page doll: follows you down the empty space to the right of the page */
+.page-doll { position: fixed; top: 28px; left: calc(50% + 492px); width: 200px; height: auto; }
+@media (max-width: 1440px) {
+  .page-doll { position: static; grid-column: 2; justify-self: center; width: 200px; margin: 0; }
+}
+@media (max-width: 760px) {
+  .page-doll { grid-column: 1; }
+}
