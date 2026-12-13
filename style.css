@@ -116,7 +116,7 @@ footer { text-align: center; font-size: .9rem; color: var(--mist); padding-top: 
 /* gallery: each card is as tall as its picture */
 .gallery { column-width: 220px; column-gap: 18px; margin-top: 18px; }
 .gallery figure { margin: 0 0 18px; break-inside: avoid; background: var(--dusk); border: 2px dashed var(--mist); border-radius: 14px; padding: 10px; }
-.gallery img { display: block; width: 100%; height: auto; border-radius: 10px; }
+.gallery img, .gallery video { display: block; width: 100%; height: auto; border-radius: 10px; }
 .gallery figcaption { padding: 8px 4px 2px; font-size: 1.3rem; color: var(--lime); line-height: 1.2; }
 .gallery small { display: block; font-size: 1rem; color: var(--sage); margin-top: 4px; }
 
